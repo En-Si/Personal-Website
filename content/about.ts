@@ -25,8 +25,8 @@ export const highSchool: Localized = {
 
 export const storyWho: Localized = {
   "zh-TW":
-    "高中畢業那年，我帶著陽明雙聯學制的文憑，以及英國倫敦、澳洲黃金海岸遊學與跨國交流的經驗，隻身去加拿大多倫多，進 Seneca Polytechnic 讀 Computer Programming and Analysis。第一學期還在畫流程圖、寫 C；到後面幾個學期，我能做網頁與 AWS 雲端服務、訓練自駕模擬的視覺模型，也做出多代理的面試教練原型。第一次看到程式照我寫的跑起來、第一次看 AI agent 自己呼叫工具時，那種「幾行文字就能做出新東西」的感覺，對我來說很接近魔法。IELTS Academic 6.5。沒有做過 co-op。現在最後一學期結束，準備回台灣找初級全端與 AI 應用工作。",
-  en: "After high school I took the dual diploma from Yang Ming, plus study tours in London and the Gold Coast, and left for Toronto to study Computer Programming and Analysis at Seneca Polytechnic. The first semester was flowcharts and C. Later I built web and AWS services, trained a vision model in a driving simulator, and made a multi-agent interview-coach prototype. The first time a program ran as I wrote it, and the first time an AI agent called a tool on its own, felt close to magic: a few lines of text making something new. My IELTS Academic score is 6.5. I did not complete a co-op. My final semester is ending, and I am returning to Taiwan for a junior full-stack and AI application role.",
+    "高中畢業那年，我帶著陽明雙聯學制的文憑，以及英國倫敦、澳洲黃金海岸遊學與跨國交流的經驗，隻身去加拿大多倫多，進 Seneca Polytechnic 讀 Computer Programming and Analysis。第一學期還在畫流程圖、寫 C；到後面幾個學期，我能做網頁與 AWS 雲端服務、訓練自駕模擬的視覺模型，也做出多代理的面試教練原型。第一次看到程式照我寫的跑起來、第一次看 AI agent 自己呼叫工具時，那種「幾行文字就能做出新東西」的感覺，對我來說很接近魔法。沒有做過 co-op。現在最後一學期結束，準備回台灣找初級全端與 AI 應用工作。",
+  en: "After high school I took the dual diploma from Yang Ming, plus study tours in London and the Gold Coast, and left for Toronto to study Computer Programming and Analysis at Seneca Polytechnic. The first semester was flowcharts and C. Later I built web and AWS services, trained a vision model in a driving simulator, and made a multi-agent interview-coach prototype. The first time a program ran as I wrote it, and the first time an AI agent called a tool on its own, felt close to magic: a few lines of text making something new. I did not complete a co-op. My final semester is ending, and I am returning to Taiwan for a junior full-stack and AI application role.",
 };
 
 export const storyBeyond: Localized = {
@@ -51,13 +51,6 @@ export const milestones: {
     label: {
       "zh-TW": "加拿大 Seneca CPA",
       en: "Seneca CPA, Canada",
-    },
-  },
-  {
-    years: "IELTS",
-    label: {
-      "zh-TW": "Academic 6.5",
-      en: "Academic 6.5",
     },
   },
 ];

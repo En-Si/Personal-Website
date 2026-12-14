@@ -1,3 +1,4 @@
+import { SemesterCarousel } from "@/components/SemesterCarousel";
 import {
   education,
   hackathon,
@@ -56,7 +57,7 @@ export default async function AboutPage({
       </header>
 
       <section className="grid gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-start">
-        <div className="relative mx-auto w-full max-w-xl pb-8 lg:mx-0">
+        <div className="relative mx-auto w-full max-w-xl translate-x-3 pb-8 sm:translate-x-5 lg:ml-8 lg:mr-0 lg:translate-x-6 xl:ml-12 xl:translate-x-8">
           <figure className="relative z-0 w-[78%] rounded-2xl bg-white p-3 pb-4 shadow-[0_16px_40px_rgba(90,60,30,0.12)]">
             <div className="aspect-[4/5] overflow-hidden rounded-xl">
               <Image
@@ -64,7 +65,7 @@ export default async function AboutPage({
                 alt={t("galleryAlt")}
                 width={1024}
                 height={1024}
-                className="h-full w-[128%] max-w-none -translate-x-[18%] object-cover object-[center_28%]"
+                className="h-full w-[128%] max-w-none -translate-x-[12%] object-cover object-[center_28%]"
               />
             </div>
             <figcaption className="mt-3 px-1 text-center text-[11px] leading-5 text-stone-600 sm:text-xs">
@@ -72,7 +73,7 @@ export default async function AboutPage({
             </figcaption>
           </figure>
 
-          <figure className="absolute -right-1 top-[38%] z-10 w-[42%] rotate-2 rounded-2xl bg-white p-2.5 pb-3 shadow-[0_18px_40px_rgba(90,60,30,0.16)] sm:-right-3 sm:top-[36%] sm:w-[40%]">
+          <figure className="absolute right-0 top-[36%] z-10 w-[42%] rotate-2 rounded-2xl bg-white p-2.5 pb-3 shadow-[0_18px_40px_rgba(90,60,30,0.16)] sm:right-1 sm:top-[34%] sm:w-[40%]">
             <Image
               src={profile.photos.aboutAutumn}
               alt={t("autumnAlt")}
@@ -98,7 +99,7 @@ export default async function AboutPage({
         </div>
       </section>
 
-      <section className="grid gap-3 pt-4 sm:grid-cols-3">
+      <section className="grid gap-3 pt-4 sm:grid-cols-2">
         {milestones.map((item) => (
           <article
             key={item.label.en}
@@ -135,18 +136,7 @@ export default async function AboutPage({
 
       <section className="rounded-[1.6rem] bg-card p-6 ring-1 ring-line/80">
         <h2 className="font-display text-2xl font-semibold">{t("courses")}</h2>
-        <ol className="mt-4 space-y-6">
-          {semesters.map((semester) => (
-            <li key={semester.term.en}>
-              <p className="text-sm font-medium">{semester.term[current]}</p>
-              <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm leading-6 text-muted">
-                {semester.courses.map((course) => (
-                  <li key={course}>{course}</li>
-                ))}
-              </ul>
-            </li>
-          ))}
-        </ol>
+        <SemesterCarousel semesters={semesters} locale={current} />
       </section>
 
       <section className="rounded-[1.6rem] bg-card p-6 ring-1 ring-line/80">
