@@ -56,16 +56,16 @@ export default async function AboutPage({
         </p>
       </header>
 
-      <section className="grid gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-start">
-        <div className="relative mx-auto w-full max-w-xl translate-x-3 pb-8 sm:translate-x-5 lg:ml-8 lg:mr-0 lg:translate-x-6 xl:ml-12 xl:translate-x-8">
-          <figure className="relative z-0 w-[78%] rounded-2xl bg-white p-3 pb-4 shadow-[0_16px_40px_rgba(90,60,30,0.12)]">
+      <section className="grid gap-10 lg:grid-cols-2 lg:items-start">
+        <div className="relative mx-auto w-full max-w-md pb-28 sm:max-w-lg lg:mx-auto lg:max-w-none lg:pb-32">
+          <figure className="relative z-0 mr-[22%] rounded-2xl bg-white p-3 pb-4 shadow-[0_16px_40px_rgba(90,60,30,0.12)]">
             <div className="aspect-[4/5] overflow-hidden rounded-xl">
               <Image
                 src={profile.photos.aboutGallery}
                 alt={t("galleryAlt")}
                 width={1024}
                 height={1024}
-                className="h-full w-[128%] max-w-none -translate-x-[12%] object-cover object-[center_28%]"
+                className="h-full w-full object-cover object-[42%_22%]"
               />
             </div>
             <figcaption className="mt-3 px-1 text-center text-[11px] leading-5 text-stone-600 sm:text-xs">
@@ -73,13 +73,13 @@ export default async function AboutPage({
             </figcaption>
           </figure>
 
-          <figure className="absolute right-0 top-[36%] z-10 w-[42%] rotate-2 rounded-2xl bg-white p-2.5 pb-3 shadow-[0_18px_40px_rgba(90,60,30,0.16)] sm:right-1 sm:top-[34%] sm:w-[40%]">
+          <figure className="absolute bottom-2 right-0 z-10 w-[46%] rotate-[3deg] rounded-2xl bg-white p-2.5 pb-3 shadow-[0_18px_40px_rgba(90,60,30,0.16)] sm:w-[44%]">
             <Image
               src={profile.photos.aboutAutumn}
               alt={t("autumnAlt")}
               width={640}
               height={640}
-              className="aspect-[4/5] w-full rounded-xl object-cover"
+              className="aspect-[4/5] w-full rounded-xl object-cover object-center"
             />
             <figcaption className="mt-2 px-1 text-center text-[10px] leading-4 text-stone-600 sm:text-[11px]">
               ✦ {t("polaroid")}
@@ -87,7 +87,7 @@ export default async function AboutPage({
           </figure>
         </div>
 
-        <div className="space-y-5">
+        <div className="space-y-5 lg:pt-1">
           <article className="rounded-[1.6rem] bg-card p-6 ring-1 ring-line/80 backdrop-blur-sm">
             <h2 className="font-display text-2xl text-foreground">{t("who")}</h2>
             <p className="mt-4 text-sm leading-8 text-muted">{storyWho[current]}</p>
