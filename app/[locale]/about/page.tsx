@@ -57,7 +57,7 @@ export default async function AboutPage({
       </header>
 
       <section className="grid gap-10 lg:grid-cols-2 lg:items-start">
-        <div className="relative mx-auto w-full max-w-md pb-28 sm:max-w-lg lg:mx-auto lg:max-w-none lg:pb-32">
+        <div className="relative mx-auto w-full max-w-md pb-16 sm:max-w-lg lg:mx-auto lg:max-w-none lg:pb-20">
           <figure className="relative z-0 mr-[22%] rounded-2xl bg-white p-3 pb-4 shadow-[0_16px_40px_rgba(90,60,30,0.12)]">
             <div className="aspect-[4/5] overflow-hidden rounded-xl">
               <Image
@@ -73,7 +73,7 @@ export default async function AboutPage({
             </figcaption>
           </figure>
 
-          <figure className="absolute bottom-2 right-0 z-10 w-[46%] rotate-[3deg] rounded-2xl bg-white p-2.5 pb-3 shadow-[0_18px_40px_rgba(90,60,30,0.16)] sm:w-[44%]">
+          <figure className="absolute bottom-14 right-0 z-10 w-[46%] -translate-y-8 rotate-[3deg] rounded-2xl bg-white p-2.5 pb-3 shadow-[0_18px_40px_rgba(90,60,30,0.16)] sm:bottom-16 sm:w-[44%] sm:-translate-y-10">
             <Image
               src={profile.photos.aboutAutumn}
               alt={t("autumnAlt")}
