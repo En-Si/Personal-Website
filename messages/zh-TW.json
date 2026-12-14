@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "title": "En-Si Lyu",
+    "description": "En-Si Lyu 的求職作品集。用程式碼與 AI，在現實世界施展魔法。"
+  },
+  "nav": {
+    "projects": "精選作品",
+    "about": "關於",
+    "resume": "履歷下載",
+    "switchTo": "EN",
+    "lumos": "Lumos / 日間模式",
+    "nox": "Nox / 夜晚模式"
+  },
+  "home": {
+    "selected": "精選作品",
+    "selectedNote": "用程式碼與 AI 構築的科技魔法",
+    "detail": "瞭解更多 →",
+    "explore": "探索我的魔法作品",
+    "resume": "下載履歷表",
+    "portraitAlt": "En-Si Lyu 在 Universal Epic Universe",
+    "imageSoon": "專案圖片稍後補上",
+    "prev": "上一組作品",
+    "next": "下一組作品"
+  },
+  "projects": {
+    "title": "精選作品",
+    "intro": "可以拿來談的軟體作品。私人倉庫不放連結。",
+    "detail": "瞭解更多 →",
+    "imageSoon": "專案圖片稍後補上"
+  },
+  "project": {
+    "problem": "問題",
+    "role": "我的部分",
+    "stack": "技術",
+    "contributions": "我做的事",
+    "outcome": "結果",
+    "back": "全部作品"
+  },
+  "about": {
+    "title": "關於我 · 我的魔法旅程",
+    "subtitle": "從台北到多倫多：從零探索軟體與 AI 的旅程",
+    "who": "關於我 | Who is En-Si?",
+    "beyond": "技術之外的我 | Beyond the Code",
+    "spellbook": "魔法專精領域",
+    "education": "學歷",
+    "courses": "與軟體工作有關的課",
+    "other": "其他課程作品",
+    "hackathon": "黑客松提案",
+    "watch": "看簡報影片",
+    "learning": "近期進修",
+    "learningNote": "以下是 Google Skills 的入門課完成紀錄，不是專業認證。",
+    "galleryAlt": "En-Si Lyu 在美術館",
+    "autumnAlt": "En-Si Lyu 在楓葉樹下",
+    "photoCaption": "相信生活美學與程式碼一樣，都是用細節構築現實世界。",
+    "polaroid": "Seneca College, Toronto (2024–2026)"
+  },
+  "notFound": {
+    "title": "找不到這個頁面",
+    "home": "回到首頁"
+  }
+}

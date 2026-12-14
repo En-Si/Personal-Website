@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "title": "En-Si Lyu",
+    "description": "Portfolio of En-Si Lyu. Turning code and AI into real-world magic."
+  },
+  "nav": {
+    "projects": "Featured",
+    "about": "About",
+    "resume": "Resume",
+    "switchTo": "中",
+    "lumos": "Lumos / Light",
+    "nox": "Nox / Night"
+  },
+  "home": {
+    "selected": "Featured work",
+    "selectedNote": "Tech magic built with code and AI",
+    "detail": "Learn more →",
+    "explore": "Explore my spells",
+    "resume": "Download resume",
+    "portraitAlt": "En-Si Lyu at Universal Epic Universe",
+    "imageSoon": "Project image coming soon",
+    "prev": "Previous projects",
+    "next": "Next projects"
+  },
+  "projects": {
+    "title": "Featured work",
+    "intro": "Software projects I can talk through. Private repositories are not linked.",
+    "detail": "Learn more →",
+    "imageSoon": "Project image coming soon"
+  },
+  "project": {
+    "problem": "Problem",
+    "role": "My part",
+    "stack": "Stack",
+    "contributions": "What I did",
+    "outcome": "Outcome",
+    "back": "All work"
+  },
+  "about": {
+    "title": "About · a magic journey",
+    "subtitle": "From Taipei to Toronto: learning software and AI from scratch",
+    "who": "Who is En-Si?",
+    "beyond": "Beyond the code",
+    "spellbook": "Spellbook",
+    "education": "Education",
+    "courses": "Software coursework",
+    "other": "Other course work",
+    "hackathon": "Hackathon proposal",
+    "watch": "Watch the pitch",
+    "learning": "Recent courses",
+    "learningNote": "These are introductory Google Skills completions, not professional certifications.",
+    "galleryAlt": "En-Si Lyu at an art gallery",
+    "autumnAlt": "En-Si Lyu under maple trees",
+    "photoCaption": "I treat everyday details the same way I treat code: they build the world you actually live in.",
+    "polaroid": "Seneca College, Toronto (2024–2026)"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "home": "Back home"
+  }
+}
