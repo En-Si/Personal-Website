@@ -28,6 +28,66 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "personal-website",
+    year: "2026",
+    featured: true,
+    coverImage: "/photos/personal-website.jpg",
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "next-intl",
+      "GitHub Actions",
+      "Vercel",
+    ],
+    links: [
+      {
+        href: "https://personal-website-two-delta-52.vercel.app/",
+        label: { "zh-TW": "開啟網站", en: "Open site" },
+      },
+      {
+        href: "https://github.com/En-Si/Personal-Website",
+        label: { "zh-TW": "GitHub", en: "GitHub" },
+      },
+    ],
+    copy: {
+      "zh-TW": {
+        title: "個人作品集網站",
+        cardTitle: "個人作品集 — 程式碼即魔法",
+        role: "個人專案",
+        tags: ["作品集", "雙語網站"],
+        summary:
+          "以「coding as magic」為主題的雙語作品集：繁中預設、英文 /en，含專案輪播、亮暗主題與 Vercel 部署。",
+        problem:
+          "需要一個能誠實呈現專案、同時支援中英切換的個人網站，而不是只有單語靜態頁。",
+        contributions: [
+          "用 Next.js App Router、TypeScript 與 Tailwind 建立版面與主題切換（Lumos / Nox）。",
+          "用 next-intl 做繁中／英文內容與路由，精選作品以輪播呈現。",
+          "接上 GitHub Actions（lint、typecheck、build）與 Vercel 自動部署。",
+        ],
+        outcome:
+          "網站已上線於 Vercel，原始碼公開在 GitHub。",
+      },
+      en: {
+        title: "Personal portfolio site",
+        cardTitle: "Personal portfolio — coding as magic",
+        role: "Individual project",
+        tags: ["Portfolio", "Bilingual site"],
+        summary:
+          "A bilingual portfolio with a coding-as-magic theme: zh-TW by default, English at /en, plus a project carousel, light/dark theme, and Vercel hosting.",
+        problem:
+          "I needed a personal site that presents projects honestly and supports Chinese and English—not a single-language static page.",
+        contributions: [
+          "Built the layout and Lumos / Nox theme toggle with Next.js App Router, TypeScript, and Tailwind.",
+          "Localized zh-TW / English content and routes with next-intl, and featured work in a carousel.",
+          "Added GitHub Actions for lint, typecheck, and build, with automatic deploys on Vercel.",
+        ],
+        outcome:
+          "The site is live on Vercel, and the source is public on GitHub.",
+      },
+    },
+  },
+  {
     slug: "united-transit",
     year: "2026",
     featured: true,
