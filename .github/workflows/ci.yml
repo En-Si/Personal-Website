@@ -1,0 +1,56 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Lint, typecheck & build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Build
+        run: npm run build
+        env:
+          # Fail the job loudly on Next.js build warnings treated as errors
+          CI: true
+
+  # Production deploy stays on Vercel Git integration (push to main → auto deploy).
+  # This job only records deploy status after CI passes on main — no duplicate deploy.
+  deploy-status:
+    name: Deploy gate
+    needs: test
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ready for Vercel
+        run: |
+          echo "CI passed on main."
+          echo "Vercel will deploy from the GitHub integration for this commit."
+          echo "Check: https://vercel.com/dashboard"
