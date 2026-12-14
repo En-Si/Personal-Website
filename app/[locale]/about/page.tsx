@@ -73,7 +73,7 @@ export default async function AboutPage({
             </figcaption>
           </figure>
 
-          <figure className="absolute bottom-14 right-0 z-10 w-[46%] -translate-y-8 rotate-[3deg] rounded-2xl bg-white p-2.5 pb-3 shadow-[0_18px_40px_rgba(90,60,30,0.16)] sm:bottom-16 sm:w-[44%] sm:-translate-y-10">
+          <figure className="absolute bottom-20 right-0 z-10 w-[46%] -translate-y-16 rotate-[3deg] rounded-2xl bg-white p-2.5 pb-3 shadow-[0_18px_40px_rgba(90,60,30,0.16)] sm:bottom-24 sm:w-[44%] sm:-translate-y-20">
             <Image
               src={profile.photos.aboutAutumn}
               alt={t("autumnAlt")}
